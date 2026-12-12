@@ -26,9 +26,24 @@
             "asset_keyword": ".ipa"
         },
         {
+            "name": "WCLab",
+            "repo": "huami1314/WCLab",
+            "asset_keyword": ".ipa"
+        },
+        {
+            "name": "WQ Files",
+            "repo": "kolbicz/WQFiles",
+            "asset_keyword": ".ipa"
+        },
+        {
             "name": "UTM",
             "repo": "utmapp/UTM",
             "asset_keyword": "UTM.ipa"
+        },
+        {
+            "name": "Swipterm",
+            "repo": "swipt-automation/Swipterm",
+            "asset_keyword": ".ipa"
         },
         {
             "name": "EHPanda",
