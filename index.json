@@ -18,8 +18,8 @@
     {
       "name": "Kazumi",
       "bundleIdentifier": "auto.kazumi",
-      "version": "2.4.9",
-      "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
+      "version": "2.5.0",
+      "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
       "iconURL": ""
     },
     {
@@ -39,8 +39,8 @@
     {
       "name": "WQ Files",
       "bundleIdentifier": "auto.wq files",
-      "version": "v0.9.63",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
+      "version": "v0.9.71",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
       "iconURL": ""
     },
     {
