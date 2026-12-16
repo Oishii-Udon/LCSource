@@ -32,15 +32,15 @@
     {
       "name": "WCLab",
       "bundleIdentifier": "auto.wclab",
-      "version": "v2.0.3",
-      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa",
+      "version": "v2.0.5",
+      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
       "iconURL": ""
     },
     {
       "name": "WQ Files",
       "bundleIdentifier": "auto.wq files",
-      "version": "v0.9.72",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
+      "version": "v0.9.73",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73/WQFiles.ipa",
       "iconURL": ""
     },
     {
