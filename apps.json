@@ -26,13 +26,23 @@
             "asset_keyword": ".ipa"
         },
         {
-            "name": "WCLab",
-            "repo": "huami1314/WCLab",
+            "name": "WQ Files",
+            "repo": "kolbicz/WQFiles",
             "asset_keyword": ".ipa"
         },
         {
-            "name": "WQ Files",
-            "repo": "kolbicz/WQFiles",
+            "name": "Samae",
+            "repo": "Mikasa-san/Samae",
+            "asset_keyword": ".ipa"
+        },
+        {
+            "name": "HotCards",
+            "repo": "NaiveTomcat/HotCards",
+            "asset_keyword": ".ipa"
+        },
+        {
+            "name": "WCLab",
+            "repo": "huami1314/WCLab",
             "asset_keyword": ".ipa"
         },
         {
