@@ -32,22 +32,22 @@
     {
       "name": "WQ Files",
       "bundleIdentifier": "auto.wq files",
-      "version": "v0.9.75",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.75/WQFiles.ipa",
+      "version": "v0.9.80",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
       "iconURL": ""
     },
     {
       "name": "Samae",
       "bundleIdentifier": "auto.samae",
-      "version": "2.5",
-      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.5/Samae-v2.5.ipa",
+      "version": "2.6.2",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.6.2/Samae-v2.6.2.ipa",
       "iconURL": ""
     },
     {
       "name": "HotCards",
       "bundleIdentifier": "auto.hotcards",
-      "version": "v1.3.0",
-      "downloadURL": "https://github.com/NaiveTomcat/HotCards/releases/download/v1.3.0/HotCards-unsigned.ipa",
+      "version": "v1.4.0",
+      "downloadURL": "https://github.com/NaiveTomcat/HotCards/releases/download/v1.4.0/HotCards-unsigned.ipa",
       "iconURL": ""
     },
     {
