@@ -32,8 +32,8 @@
     {
       "name": "WQ Files",
       "bundleIdentifier": "auto.wq files",
-      "version": "v0.9.80",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
+      "version": "v0.9.90",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
       "iconURL": ""
     },
     {
@@ -82,7 +82,7 @@
       "name": "Hana",
       "bundleIdentifier": "auto.hana",
       "version": "v1.1.0",
-      "downloadURL": "https://github.com/celia-sh/Hana/releases/download/v1.1.0/Hana-iOS-1.1.0-45-unsigned.ipa",
+      "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.1.0/Hana-iOS-1.1.0-45-unsigned.ipa",
       "iconURL": ""
     }
   ]
