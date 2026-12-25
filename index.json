@@ -56,34 +56,6 @@
       "version": "v2.0.5",
       "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
       "iconURL": ""
-    },
-    {
-      "name": "UTM",
-      "bundleIdentifier": "auto.utm",
-      "version": "v5.0.9-2",
-      "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM.ipa",
-      "iconURL": ""
-    },
-    {
-      "name": "Swipterm",
-      "bundleIdentifier": "auto.swipterm",
-      "version": "v0.1.1",
-      "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.1.1/Swipterm.ipa",
-      "iconURL": ""
-    },
-    {
-      "name": "EHPanda",
-      "bundleIdentifier": "auto.ehpanda",
-      "version": "3.1.0",
-      "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-GitHub.ipa",
-      "iconURL": ""
-    },
-    {
-      "name": "Hana",
-      "bundleIdentifier": "auto.hana",
-      "version": "v1.1.0",
-      "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.1.0/Hana-iOS-1.1.0-45-unsigned.ipa",
-      "iconURL": ""
     }
   ]
 }
