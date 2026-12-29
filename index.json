@@ -39,8 +39,8 @@
     {
       "name": "Samae",
       "bundleIdentifier": "auto.samae",
-      "version": "3.0.2",
-      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.0.2/Samae_3.0.2.ipa",
+      "version": "3.1",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.1/Samae_3.1.ipa",
       "iconURL": ""
     },
     {
@@ -67,8 +67,8 @@
     {
       "name": "Swipterm",
       "bundleIdentifier": "auto.swipterm",
-      "version": "v0.2.4",
-      "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.2.4/Swipterm.ipa",
+      "version": "v0.2.5",
+      "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.2.5/Swipterm.ipa",
       "iconURL": ""
     },
     {
