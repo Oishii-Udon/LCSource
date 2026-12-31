@@ -39,8 +39,8 @@
     {
       "name": "Samae",
       "bundleIdentifier": "auto.samae",
-      "version": "3.8.8",
-      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.8.8/Samae_3.8.8.ipa",
+      "version": "3.9.1",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.1/Samae_3.9.1.ipa",
       "iconURL": ""
     },
     {
@@ -53,8 +53,8 @@
     {
       "name": "WCLab",
       "bundleIdentifier": "auto.wclab",
-      "version": "v2.0.5",
-      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
+      "version": "v2.0.6",
+      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.6/WCLab_2.0.6.ipa",
       "iconURL": ""
     },
     {
@@ -81,8 +81,8 @@
     {
       "name": "Hana",
       "bundleIdentifier": "auto.hana",
-      "version": "v1.1.0",
-      "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.1.0/Hana-iOS-1.1.0-45-unsigned.ipa",
+      "version": "v1.1.1",
+      "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.1.1/Hana-iOS-1.1.1-46-unsigned.ipa",
       "iconURL": ""
     }
   ]
