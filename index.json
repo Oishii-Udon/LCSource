@@ -4,8 +4,8 @@
     {
       "name": "PiliPlus",
       "bundleIdentifier": "auto.piliplus",
-      "version": "2.2.2-pre3",
-      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_ios_2.2.2%2B5765.ipa",
+      "version": "2.2.2",
+      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2/PiliPlus_ios_2.2.2%2B5791.ipa",
       "iconURL": ""
     },
     {
@@ -39,8 +39,8 @@
     {
       "name": "Samae",
       "bundleIdentifier": "auto.samae",
-      "version": "3.9.9",
-      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.9/Samae_3.9.9.ipa",
+      "version": "3.9.12",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.12/Samae_3.9.12.ipa",
       "iconURL": ""
     },
     {
@@ -48,13 +48,6 @@
       "bundleIdentifier": "auto.hotcards",
       "version": "v1.4.0",
       "downloadURL": "https://github.com/NaiveTomcat/HotCards/releases/download/v1.4.0/HotCards-unsigned.ipa",
-      "iconURL": ""
-    },
-    {
-      "name": "WCLab",
-      "bundleIdentifier": "auto.wclab",
-      "version": "v2.0.6",
-      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.6/WCLab_2.0.6.ipa",
       "iconURL": ""
     },
     {
